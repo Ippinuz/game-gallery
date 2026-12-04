@@ -1,0 +1,238 @@
+/* tokens */
+:root {
+    --dark: #0A0A0A;
+    --dark-2: #161616;
+    --light: #F9F9F9;
+    --light-2: #D7D7D7;
+    --font: "Chakra Petch", sans-serif;
+    --text-lg: 20px;
+    --text-sm: 14px;
+    --text-xs: 12px;
+    --fw-400: 400;
+    --fw-600: 600;
+}
+
+/* reset */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font);
+    background: linear-gradient(330deg, rgba(22, 22, 22, 1) 0%, rgba(10, 10, 10, 1) 100%);
+    color: var(--light);
+    margin: 0 auto;
+    width: 90vw;
+    padding: 96px 15px;
+}
+
+img {
+    display: block;
+    object-fit: cover;
+}
+
+#gallery {
+    display: grid;
+    /* grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); */
+    grid-template-columns: repeat(auto-fit, 216px);
+    justify-content: center;
+    gap: 24px;
+}
+
+/* card game */
+.card-game-link {
+    position: relative;
+}
+
+.card-game {
+    overflow: hidden;
+    border-radius: 8px;
+    transition: all ease .2s;
+}
+
+.card-game-img img {
+    width: 216px;
+    height: 320px;
+    border-radius: 8px;
+}
+
+.card-game-title {
+    padding: 8px;
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    transition: all .2s ease-in-out;
+}
+
+.card-game-title:hover {
+    opacity: 1;
+    background-color: rgba(0, 0, 0, 0.50);
+    backdrop-filter: blur(3px);
+}
+
+.card-game-title h2 {
+    font-size: var(--text-lg);
+}
+
+.card-game-title span {
+    font-size: var(--text-sm);
+    color: var(--light-2);
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.filters input,
+.filters select {
+    background: var(--dark-2);
+    color: var(--light-2);
+    border: 1px solid var(--dark-2);
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-family: inherit;
+}
+
+.filters select {
+    cursor: pointer;
+}
+
+.filters input {
+    max-width: 250px;
+}
+
+/* Card link */
+.card-game-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Game page */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.back {
+    display: flex;
+    margin-bottom: 24px;
+    color: var(--light-2);
+    text-decoration: none;
+}
+
+.game-page {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+}
+
+.game-page-grid {
+    width: 300px;
+    border-radius: 8px;
+}
+
+.game-page-info h1 {
+    font-size: 40px;
+    line-height: 1.1;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 700px) {
+    .game-page {
+        flex-direction: column;
+    }
+
+    .game-page-grid {
+        width: 100%;
+    }
+
+    .filters {
+        flex-direction: column;
+    }
+}
+
+.badges {
+    display: flex;
+    gap: 8px;
+}
+
+.badge {
+    font-size: var(--text-sm);
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 8px;
+    margin-top: 8px;
+    background: var(--dark);
+}
+
+/* blurred hero background */
+.game-hero {
+    position: fixed;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    filter: blur(10px) brightness(0.3);
+    transform: scale(1.2);
+    z-index: -1;
+    pointer-events: none;
+}
+
+[data-chip] {
+    font-size: var(--text-sm);
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 8px;
+    margin-top: 8px;
+    background: var(--dark);
+}
+
+[data-chip="Finished"] {
+    background: rgba(50, 229, 83, 0.20);
+}
+
+[data-chip="Platinum"] {
+    background: rgba(160, 120, 255, 0.20);
+}
+
+[data-chip="Archived"] {
+    background: rgba(160, 160, 160, 0.20);
+}
+
+[data-chip="Wishlist"] {
+    background: rgba(50, 160, 229, 0.20);
+}
+
+[data-chip="Dropped"] {
+    background: rgba(229, 50, 50, 0.20);
+}
+
+.game-page-dev {
+    flex-wrap: wrap;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin: 24px 0;
+}
+
+.game-page-dev h6 {
+    font-size: var(--text-sm);
+}
+
+.game-page-dev span {
+    font-size: var(--text-sm);
+    color: var(--light-2);
+}

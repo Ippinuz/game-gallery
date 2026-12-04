@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ps1",
+    "name": "Playstation",
+    "status": "Finished",
+    "platform": "Playstation",
+    "playedOn": "Playstation",
+    "year": null,
+    "grid": null,
+    "hero": null
+  },
+  {
+    "id": "ps2",
+    "name": "Playstation 2",
+    "status": "Finished",
+    "platform": "Playstation 2",
+    "playedOn": "Playstation 2",
+    "year": null,
+    "grid": null,
+    "hero": null
+  },
+  {
+    "id": "ps3",
+    "name": "Playstation 3",
+    "status": "Finished",
+    "platform": "Playstation 3",
+    "playedOn": "Playstation 3",
+    "year": null,
+    "grid": null,
+    "hero": null
+  },
+  {
+    "id": "ps4",
+    "name": "Playstation 4",
+    "status": "Finished",
+    "platform": "Playstation 4",
+    "playedOn": "Playstation 4",
+    "year": null,
+    "grid": null,
+    "hero": null
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "xbox-one",
+    "name": "Xbox One",
+    "status": "Finished",
+    "platform": "Xbox One",
+    "playedOn": "Xbox One",
+    "year": null,
+    "grid": null,
+    "hero": null
+  },
+  {
+    "id": "xbox-360",
+    "name": "Xbox 360",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": null,
+    "grid": null,
+    "hero": null
+  }
+]

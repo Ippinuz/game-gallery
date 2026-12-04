@@ -1,0 +1,42 @@
+[
+  {
+    "id": "steam",
+    "name": "Steam",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "Steam",
+    "year": null,
+    "grid": null,
+    "hero": null
+  },
+  {
+    "id": "epic-games",
+    "name": "Epic Games",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "Epic Games",
+    "year": null,
+    "grid": null,
+    "hero": null
+  },
+  {
+    "id": "pirata",
+    "name": "Pirata",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "PC",
+    "year": null,
+    "grid": null,
+    "hero": null
+  },
+  {
+    "id": "port-pc",
+    "name": "Port PC",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "PC",
+    "year": null,
+    "grid": null,
+    "hero": null
+  }
+]
