@@ -1,42 +1,172 @@
 [
   {
-    "id": "steam",
-    "name": "Steam",
+    "id": "bf4-steam",
+    "name": "Battefield 4",
     "status": "Finished",
     "platform": "PC",
     "playedOn": "Steam",
-    "year": null,
-    "grid": null,
-    "hero": null
+    "year": 2025,
+    "grid": "assets/img/grids/pc/bf4-grid.webp",
+    "hero": "assets/img/heros/pc/bf4-hero.webp"
   },
   {
-    "id": "epic-games",
-    "name": "Epic Games",
+    "id": "bl2-steam",
+    "name": "Borderlands 2",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "Steam",
+    "year": 2026,
+    "grid": "assets/img/grids/pc/bl2-grid.webp",
+    "hero": "assets/img/heros/pc/bl2-hero.webp"
+  },
+  {
+    "id": "cod-mw",
+    "name": "Call of Duty Modern Warfare (2019)",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "Steam",
+    "year": 2026,
+    "grid": "assets/img/grids/pc/cod-mw-grid.webp",
+    "hero": "assets/img/heros/pc/cod-mw-hero.webp"
+  },
+  {
+    "id": "car-21",
+    "name": "Car Mechanic Simulator 21 🏆",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "Steam",
+    "year": 2026,
+    "grid": "assets/img/grids/pc/car-21-grid.webp",
+    "hero": "assets/img/heros/pc/car-21-hero.webp"
+  },
+  {
+    "id": "ds3",
+    "name": "Dark Souls lll",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "Steam",
+    "year": 2026,
+    "grid": "assets/img/grids/pc/ds3-grid.webp",
+    "hero": "assets/img/heros/pc/ds3-hero.webp"
+  },
+  {
+    "id": "dsr",
+    "name": "Dark Souls Remastered",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "Steam",
+    "year": 2025,
+    "grid": "assets/img/grids/pc/dsr-grid.webp",
+    "hero": "assets/img/heros/pc/dsr-hero.webp"
+  },
+  {
+    "id": "fc5",
+    "name": "Far Cry 5",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "Steam",
+    "year": 2025,
+    "grid": "assets/img/grids/pc/fc5-grid.webp",
+    "hero": "assets/img/heros/pc/fc5-hero.webp"
+  },
+  {
+    "id": "grid-2",
+    "name": "Grid 2",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "Steam",
+    "year": 2026,
+    "grid": "assets/img/grids/pc/grid-2-grid.webp",
+    "hero": "assets/img/heros/pc/grid-2-hero.webp"
+  },
+  {
+    "id": "crew-2",
+    "name": "The Crew 2",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "Steam",
+    "year": 2025,
+    "grid": "assets/img/grids/pc/crew-2-grid.webp",
+    "hero": "assets/img/heros/pc/crew-2-hero.webp"
+  },
+  {
+    "id": "ghost-wild",
+    "name": "Tom Clancy's Ghost Recon Wildlands",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "Steam",
+    "year": 2024,
+    "grid": "assets/img/grids/pc/ghost-wild-grid.webp",
+    "hero": "assets/img/heros/pc/ghost-wild-hero.webp"
+  },
+  {
+    "id": "bl1",
+    "name": "Borderlands",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "PC",
+    "year": 2024,
+    "grid": "assets/img/grids/pc/bl1-grid.webp",
+    "hero": "assets/img/heros/pc/bl1-hero.webp"
+  },
+  {
+    "id": "bl2-pirata",
+    "name": "Borderlands 2",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "PC",
+    "year": 2024,
+    "grid": "assets/img/grids/pc/bl2-grid.webp",
+    "hero": "assets/img/heros/pc/bl2-hero.webp"
+  },
+  {
+    "id": "cod-4-pirata",
+    "name": "Call of Duty 4 Modern Warfare",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "PC",
+    "year": 2025,
+    "grid": "assets/img/grids/pc/cod-4-grid.webp",
+    "hero": "assets/img/heros/pc/cod-4-hero.webp"
+  },
+  {
+    "id": "cod-mw2-cr",
+    "name": "Call of Duty Modern Warfare 2 Remastered",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "PC",
+    "year": 2025,
+    "grid": "assets/img/grids/pc/cod-mw2-cr-grid.webp",
+    "hero": "assets/img/heros/pc/cod-mw2-cr-hero.webp"
+  },
+  {
+    "id": "powerwash",
+    "name": "PowerWash Simulator",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "PC",
+    "year": 2025,
+    "grid": "assets/img/grids/pc/powerwash-grid.webp",
+    "hero": "assets/img/heros/pc/powerwash-hero.webp"
+  },
+  {
+    "id": "sr-22",
+    "name": "Saints Row (2022)",
     "status": "Finished",
     "platform": "PC",
     "playedOn": "Epic Games",
-    "year": null,
-    "grid": null,
-    "hero": null
+    "year": 2025,
+    "grid": "assets/img/grids/pc/sr-22-grid.webp",
+    "hero": "assets/img/heros/pc/sr-22-hero.webp"
   },
   {
-    "id": "pirata",
-    "name": "Pirata",
+    "id": "black-pc",
+    "name": "Black",
     "status": "Finished",
     "platform": "PC",
     "playedOn": "PC",
-    "year": null,
-    "grid": null,
-    "hero": null
-  },
-  {
-    "id": "port-pc",
-    "name": "Port PC",
-    "status": "Finished",
-    "platform": "PC",
-    "playedOn": "PC",
-    "year": null,
-    "grid": null,
-    "hero": null
+    "year": 2026,
+    "grid": "assets/img/grids/pc/black-grid.webp",
+    "hero": "assets/img/heros/pc/black-hero.webp"
   }
 ]

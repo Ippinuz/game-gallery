@@ -1,13 +1,13 @@
 [
   {
-    "id": "ps1",
-    "name": "Playstation",
+    "id": "ace-2",
+    "name": "Ace Combat 2",
     "status": "Finished",
     "platform": "Playstation",
-    "playedOn": "Playstation",
-    "year": null,
-    "grid": null,
-    "hero": null
+    "playedOn": "PC",
+    "year": 2023,
+    "grid": "assets/img/grids/ps1/ace-2-grid.webp",
+    "hero": "assets/img/heros/ps1/ace-2-hero.webp"
   },
   {
     "id": "ps2",

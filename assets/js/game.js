@@ -30,7 +30,7 @@ loadGames()
 
     // Hero is the banner; if hero.webp does not exist yet, the grid image shows instead.
     container.innerHTML = `
-      <div class="game-hero" style="background-image: url('${game.hero}'), url('${game.grid}')"></div>
+      <div class="game-hero" style="background-image: url('${game.hero}')"></div>
       <article class="game-page">
         <img class="game-page-grid" src="${game.grid}" alt="${game.name}">
         <div class="game-page-info">
