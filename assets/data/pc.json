@@ -1,11 +1,13 @@
 [
   {
     "id": "bf4-steam",
-    "name": "Battefield 4",
+    "name": "Battlefield 4",
     "status": "Finished",
     "platform": "PC",
     "playedOn": "Steam",
     "year": 2025,
+    "completion": "Story Mode",
+    "score": 10,
     "grid": "assets/img/grids/pc/bf4-grid.webp",
     "hero": "assets/img/heros/pc/bf4-hero.webp"
   },
@@ -16,6 +18,8 @@
     "platform": "PC",
     "playedOn": "Steam",
     "year": 2026,
+    "completion": "Story Mode",
+    "score": 10,
     "grid": "assets/img/grids/pc/bl2-grid.webp",
     "hero": "assets/img/heros/pc/bl2-hero.webp"
   },
@@ -26,6 +30,8 @@
     "platform": "PC",
     "playedOn": "Steam",
     "year": 2026,
+    "completion": "Story Mode",
+    "score": 7,
     "grid": "assets/img/grids/pc/cod-mw-grid.webp",
     "hero": "assets/img/heros/pc/cod-mw-hero.webp"
   },
@@ -36,16 +42,20 @@
     "platform": "PC",
     "playedOn": "Steam",
     "year": 2026,
+    "completion": "Platinum",
+    "score": 8,
     "grid": "assets/img/grids/pc/car-21-grid.webp",
     "hero": "assets/img/heros/pc/car-21-hero.webp"
   },
   {
     "id": "ds3",
-    "name": "Dark Souls lll",
+    "name": "Dark Souls III",
     "status": "Finished",
     "platform": "PC",
     "playedOn": "Steam",
     "year": 2026,
+    "completion": "Story Mode",
+    "score": 9,
     "grid": "assets/img/grids/pc/ds3-grid.webp",
     "hero": "assets/img/heros/pc/ds3-hero.webp"
   },
@@ -56,6 +66,8 @@
     "platform": "PC",
     "playedOn": "Steam",
     "year": 2025,
+    "completion": "Story Mode",
+    "score": 10,
     "grid": "assets/img/grids/pc/dsr-grid.webp",
     "hero": "assets/img/heros/pc/dsr-hero.webp"
   },
@@ -66,6 +78,8 @@
     "platform": "PC",
     "playedOn": "Steam",
     "year": 2025,
+    "completion": "Story Mode",
+    "score": 7,
     "grid": "assets/img/grids/pc/fc5-grid.webp",
     "hero": "assets/img/heros/pc/fc5-hero.webp"
   },
@@ -76,6 +90,8 @@
     "platform": "PC",
     "playedOn": "Steam",
     "year": 2026,
+    "completion": "Story Mode",
+    "score": 8,
     "grid": "assets/img/grids/pc/grid-2-grid.webp",
     "hero": "assets/img/heros/pc/grid-2-hero.webp"
   },
@@ -86,6 +102,8 @@
     "platform": "PC",
     "playedOn": "Steam",
     "year": 2025,
+    "completion": "Platinum",
+    "score": 9,
     "grid": "assets/img/grids/pc/crew-2-grid.webp",
     "hero": "assets/img/heros/pc/crew-2-hero.webp"
   },
@@ -96,6 +114,8 @@
     "platform": "PC",
     "playedOn": "Steam",
     "year": 2024,
+    "completion": "Story Mode",
+    "score": 10,
     "grid": "assets/img/grids/pc/ghost-wild-grid.webp",
     "hero": "assets/img/heros/pc/ghost-wild-hero.webp"
   },
@@ -106,6 +126,8 @@
     "platform": "PC",
     "playedOn": "PC",
     "year": 2024,
+    "completion": "Story Mode",
+    "score": 7,
     "grid": "assets/img/grids/pc/bl1-grid.webp",
     "hero": "assets/img/heros/pc/bl1-hero.webp"
   },
@@ -116,6 +138,8 @@
     "platform": "PC",
     "playedOn": "PC",
     "year": 2024,
+    "completion": "Story Mode",
+    "score": 10,
     "grid": "assets/img/grids/pc/bl2-grid.webp",
     "hero": "assets/img/heros/pc/bl2-hero.webp"
   },
@@ -126,6 +150,8 @@
     "platform": "PC",
     "playedOn": "PC",
     "year": 2025,
+    "completion": "Story Mode",
+    "score": 10,
     "grid": "assets/img/grids/pc/cod-4-grid.webp",
     "hero": "assets/img/heros/pc/cod-4-hero.webp"
   },
@@ -136,6 +162,8 @@
     "platform": "PC",
     "playedOn": "PC",
     "year": 2025,
+    "completion": "Story Mode",
+    "score": 10,
     "grid": "assets/img/grids/pc/cod-mw2-cr-grid.webp",
     "hero": "assets/img/heros/pc/cod-mw2-cr-hero.webp"
   },
@@ -146,6 +174,8 @@
     "platform": "PC",
     "playedOn": "PC",
     "year": 2025,
+    "completion": "Story Mode",
+    "score": 8,
     "grid": "assets/img/grids/pc/powerwash-grid.webp",
     "hero": "assets/img/heros/pc/powerwash-hero.webp"
   },
@@ -156,6 +186,8 @@
     "platform": "PC",
     "playedOn": "Epic Games",
     "year": 2025,
+    "completion": "Story Mode",
+    "score": 7,
     "grid": "assets/img/grids/pc/sr-22-grid.webp",
     "hero": "assets/img/heros/pc/sr-22-hero.webp"
   },
@@ -166,6 +198,8 @@
     "platform": "PC",
     "playedOn": "PC",
     "year": 2026,
+    "completion": "Story Mode",
+    "score": 10,
     "grid": "assets/img/grids/pc/black-grid.webp",
     "hero": "assets/img/heros/pc/black-hero.webp"
   }

@@ -1,13 +1,51 @@
 [
   {
-    "id": "xbox-one",
-    "name": "Xbox One",
+    "id": "bf1-xbox",
+    "name": "Battlefield 1",
     "status": "Finished",
     "platform": "Xbox One",
-    "playedOn": "Xbox One",
-    "year": null,
-    "grid": null,
-    "hero": null
+    "playedOn": "PC",
+    "year": 2022,
+    "completion": "Story Mode",
+    "score": 9,
+    "grid": "assets/img/grids/xbox/bf1-grid.webp",
+    "hero": "assets/img/heros/xbox/bf1-hero.webp"
+  },
+  {
+    "id": "bf4-xbox",
+    "name": "Battlefield 4",
+    "status": "Finished",
+    "platform": "Xbox One",
+    "playedOn": "PC",
+    "year": 2022,
+    "completion": "Story Mode",
+    "score": 10,
+    "grid": "assets/img/grids/xbox/bf4-grid.webp",
+    "hero": "assets/img/heros/xbox/bf4-hero.webp"
+  },
+  {
+    "id": "bfv-xbox",
+    "name": "Battlefield v",
+    "status": "Finished",
+    "platform": "Xbox One",
+    "playedOn": "PC",
+    "year": 2022,
+    "completion": "Story Mode",
+    "score": 7,
+    "grid": "assets/img/grids/xbox/bfv-grid.webp",
+    "hero": "assets/img/heros/xbox/bfv-hero.webp"
+  },
+  {
+    "id": "crack-3",
+    "name": "Crackdown 3",
+    "status": "Finished",
+    "platform": "Xbox One",
+    "playedOn": "PC",
+    "year": 2022,
+    "completion": "Story Mode",
+    "score": 6,
+    "grid": "assets/img/grids/xbox/crack-3-grid.webp",
+    "hero": "assets/img/heros/xbox/crack-3-hero.webp"
   },
   {
     "id": "xbox-360",
@@ -16,7 +54,9 @@
     "platform": "Xbox 360",
     "playedOn": "Xbox 360",
     "year": null,
-    "grid": null,
-    "hero": null
+    "completion": "Story Mode",
+    "score": null,
+    "grid": "assets/img/xbox-grid.webp",
+    "hero": "assets/img/xbox-hero.webp"
   }
 ]

@@ -6,6 +6,8 @@
     "platform": "Playstation",
     "playedOn": "PC",
     "year": 2023,
+    "completion": "Story Mode",
+    "score": 10,
     "grid": "assets/img/grids/ps1/ace-2-grid.webp",
     "hero": "assets/img/heros/ps1/ace-2-hero.webp"
   },
@@ -16,18 +18,10 @@
     "platform": "Playstation 2",
     "playedOn": "Playstation 2",
     "year": null,
-    "grid": null,
-    "hero": null
-  },
-  {
-    "id": "ps3",
-    "name": "Playstation 3",
-    "status": "Finished",
-    "platform": "Playstation 3",
-    "playedOn": "Playstation 3",
-    "year": null,
-    "grid": null,
-    "hero": null
+    "completion": "Story Mode",
+    "score": null,
+    "grid": "assets/img/ps-grid.webp",
+    "hero": "assets/img/ps-hero.webp"
   },
   {
     "id": "ps4",
@@ -36,7 +30,9 @@
     "platform": "Playstation 4",
     "playedOn": "Playstation 4",
     "year": null,
-    "grid": null,
-    "hero": null
+    "completion": "Story Mode",
+    "score": null,
+    "grid": "assets/img/ps-grid.webp",
+    "hero": "assets/img/ps-hero.webp"
   }
 ]
