@@ -6,9 +6,11 @@
     --light: #F9F9F9;
     --light-2: #D7D7D7;
     --light-3: #848484;
+    --xbox: #017F01;
+    --ps: #013088;
     --font: "Chakra Petch", sans-serif;
     --text-2xl: 24px;
-    --text-lg: 20px;
+    --text-lg: 18px;
     --text-sm: 14px;
     --text-xs: 12px;
     --fw-400: 400;
@@ -28,8 +30,8 @@ body {
     background: linear-gradient(330deg, rgba(22, 22, 22, 1) 0%, rgba(10, 10, 10, 1) 100%);
     color: var(--light);
     margin: 0 auto;
-    max-width: 1200px;
-    padding: 96px 0;
+    max-width: 1140px;
+    padding: 96px 15px;
 }
 
 img {
@@ -39,7 +41,7 @@ img {
 
 #gallery {
     display: grid;
-    grid-template-columns: repeat(auto-fit, 160px);
+    grid-template-columns: repeat(auto-fit, 200px);
     justify-content: center;
     gap: 24px;
 }
@@ -56,8 +58,8 @@ img {
 }
 
 .card-game-img img {
-    width: 160px;
-    height: 240px;
+    width: 200px;
+    height: 300px;
     border-radius: 8px;
 }
 
@@ -71,7 +73,7 @@ img {
     justify-content: center;
     flex-direction: column;
     text-align: center;
-    transition: all .2s ease-in-out;
+    transition: all 200ms ease-in-out;
 }
 
 .card-game-title:hover {

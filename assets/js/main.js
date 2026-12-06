@@ -22,8 +22,7 @@ function render(list) {
         </div>
         <div class="card-game-title">
           <h2>${game.name}</h2>
-          <span>${game.platform}</span>
-          <span>${game.year ?? ""}</span>
+         <span>${game.platform}</span>
         </div>
       </article>
     </a>`
