@@ -21,8 +21,8 @@ function render(list) {
           <img src="${game.grid}" alt="${game.name}" loading="lazy">
         </div>
         <div class="card-game-title">
-          <h2>${game.name}</h2>
-         <span>${game.platform}</span>
+          <h3>${game.name}</h3>
+         <span>${game.playedOn}</span>
         </div>
       </article>
     </a>`

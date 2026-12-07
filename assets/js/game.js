@@ -6,9 +6,9 @@ function cards(game) {
   return [
     ["Status", game.status],
     ["Platform", game.platform],
-    ["Played On", game.playedOn],
+    ["Played on", game.playedOn],
     ["Year", game.year],
-    ["My Score", game.score != null ? `${game.score}<small>/10</small>` : null],
+    ["My score", game.score != null ? `${game.score}<small>/10</small>` : null],
     ["Completion", game.completion != null ? `${game.completion}` : null],
   ]
     .filter(([, value]) => value != null && value !== "")
@@ -34,6 +34,7 @@ loadGames()
           <img src="${game.hero}" alt="" onerror="this.onerror=null;this.src='${game.grid}'">
           <div class="game-title">
             <h2>${game.name}</h2>
+            <span data-status="${game.status}">${game.status}</span>
             ${game.release ? `<span class="game-release">${game.release}</span>` : ""}
           </div>
         </div>
