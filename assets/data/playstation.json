@@ -8,32 +8,7 @@
     "year": 2023,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/grids/ps1/ace-2-grid.webp",
-    "hero": "assets/img/heros/ps1/ace-2-hero.webp"
-  },
-  {
-    "id": "25-life",
-    "name": "25 To Life",
-    "status": "Finished",
-    "platform": "Playstation 2",
-    "playedOn": "Playstation 2",
-    "year": 2023,
-    "completion": "Story Mode",
-    "score": 6,
-    "grid": "assets/img/ps-grid.webp",
-    "hero": "assets/img/ps-hero.webp"
-  },
-  {
-    "id": "ace-4",
-    "name": "Ace Combat 04: Shattered Skies",
-    "status": "Finished",
-    "platform": "Playstation 2",
-    "playedOn": "Playstation 2",
-    "year": 2023,
-    "completion": "Story Mode",
-    "score": 10,
-    "grid": "assets/img/ps-grid.webp",
-    "hero": "assets/img/ps-hero.webp"
+    "grid": "assets/img/ps/ace-2.webp"
   },
   {
     "id": "black-ps",
@@ -44,32 +19,7 @@
     "year": 2023,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/ps-grid.webp",
-    "hero": "assets/img/ps-hero.webp"
-  },
-  {
-    "id": "cod-2-big",
-    "name": "Call of Duty 2 Big Red One",
-    "status": "Finished",
-    "platform": "Playstation 2",
-    "playedOn": "Playstation 2",
-    "year": 2024,
-    "completion": "Story Mode",
-    "score": 6,
-    "grid": "assets/img/ps-grid.webp",
-    "hero": "assets/img/ps-hero.webp"
-  },
-  {
-    "id": "cod-big",
-    "name": "Call of Duty 2 Finest Hour",
-    "status": "Finished",
-    "platform": "Playstation 2",
-    "playedOn": "Playstation 2",
-    "year": 2023,
-    "completion": "Story Mode",
-    "score": 5,
-    "grid": "assets/img/ps-grid.webp",
-    "hero": "assets/img/ps-hero.webp"
+    "grid": "assets/img/ps/black.webp"
   },
   {
     "id": "dbz-budokai-3",
@@ -80,56 +30,7 @@
     "year": 2023,
     "completion": "Story Mode",
     "score": 7,
-    "grid": "assets/img/ps-grid.webp",
-    "hero": "assets/img/ps-hero.webp"
-  },
-  {
-    "id": "gow",
-    "name": "God of War",
-    "status": "Finished",
-    "platform": "Playstation 2",
-    "playedOn": "Playstation 2",
-    "year": 2023,
-    "completion": "Story Mode",
-    "score": 8,
-    "grid": "assets/img/ps-grid.webp",
-    "hero": "assets/img/ps-hero.webp"
-  },
-  {
-    "id": "gow-2",
-    "name": "God of War II",
-    "status": "Finished",
-    "platform": "Playstation 2",
-    "playedOn": "Playstation 2",
-    "year": 2023,
-    "completion": "Story Mode",
-    "score": 9,
-    "grid": "assets/img/ps-grid.webp",
-    "hero": "assets/img/ps-hero.webp"
-  },
-  {
-    "id": "nfs-mw",
-    "name": "Need for Speed Most Wanted",
-    "status": "Finished",
-    "platform": "Playstation 2",
-    "playedOn": "Playstation 2",
-    "year": 2023,
-    "completion": "Story Mode",
-    "score": 8,
-    "grid": "assets/img/ps-grid.webp",
-    "hero": "assets/img/ps-hero.webp"
-  },
-  {
-    "id": "nfs-u2",
-    "name": "Need for Speed Underground 2",
-    "status": "Finished",
-    "platform": "Playstation 2",
-    "playedOn": "Playstation 2",
-    "year": 2024,
-    "completion": "Story Mode",
-    "score": 8,
-    "grid": "assets/img/ps-grid.webp",
-    "hero": "assets/img/ps-hero.webp"
+    "grid": "assets/img/ps/dbz-budokai-3.webp"
   },
   {
     "id": "cdz-hades",
@@ -140,8 +41,84 @@
     "year": 2023,
     "completion": "Story Mode",
     "score": 7,
-    "grid": "assets/img/ps-grid.webp",
-    "hero": "assets/img/ps-hero.webp"
+    "grid": "assets/img/ps/ps.png"
+  },
+  {
+    "id": "cod-finest",
+    "name": "Call of Duty Finest Hour",
+    "status": "Finished",
+    "platform": "Playstation 2",
+    "playedOn": "Playstation 2",
+    "year": 2023,
+    "completion": "Story Mode",
+    "score": 5,
+    "grid": "assets/img/ps/cod-finest.webp"
+  },
+  {
+    "id": "nfs-mw",
+    "name": "Need for Speed Most Wanted",
+    "status": "Finished",
+    "platform": "Playstation 2",
+    "playedOn": "Playstation 2",
+    "year": 2023,
+    "completion": "Story Mode",
+    "score": 8,
+    "grid": "assets/img/ps/ps.png"
+  },
+  {
+    "id": "gow",
+    "name": "God of War",
+    "status": "Finished",
+    "platform": "Playstation 2",
+    "playedOn": "Playstation 2",
+    "year": 2023,
+    "completion": "Story Mode",
+    "score": 8,
+    "grid": "assets/img/ps/ps.png"
+  },
+  {
+    "id": "25-life",
+    "name": "25 To Life",
+    "status": "Finished",
+    "platform": "Playstation 2",
+    "playedOn": "Playstation 2",
+    "year": 2023,
+    "completion": "Story Mode",
+    "score": 6,
+    "grid": "assets/img/ps/25-life.webp"
+  },
+  {
+    "id": "cod-2-big",
+    "name": "Call of Duty 2 Big Red One",
+    "status": "Finished",
+    "platform": "Playstation 2",
+    "playedOn": "Playstation 2",
+    "year": 2024,
+    "completion": "Story Mode",
+    "score": 6,
+    "grid": "assets/img/ps/cod-2-big.webp"
+  },
+  {
+    "id": "ace-4",
+    "name": "Ace Combat 04: Shattered Skies",
+    "status": "Finished",
+    "platform": "Playstation 2",
+    "playedOn": "Playstation 2",
+    "year": 2023,
+    "completion": "Story Mode",
+    "score": 10,
+    "grid": "assets/img/ps/ace-4.webp"
+  },
+  {
+    "id": "nfs-u2",
+    "name": "Need for Speed Underground 2",
+    "status": "Finished",
+    "platform": "Playstation 2",
+    "playedOn": "Playstation 2",
+    "year": 2024,
+    "completion": "Story Mode",
+    "score": 8,
+    "grid": "assets/img/ps/ps.png"
   },
   {
     "id": "true-crime",
@@ -152,11 +129,21 @@
     "year": 2023,
     "completion": "Story Mode",
     "score": 6,
-    "grid": "assets/img/ps-grid.webp",
-    "hero": "assets/img/ps-hero.webp"
+    "grid": "assets/img/ps/ps.png"
   },
   {
-    "id": "blood",
+    "id": "gow-2",
+    "name": "God of War II",
+    "status": "Finished",
+    "platform": "Playstation 2",
+    "playedOn": "Playstation 2",
+    "year": 2023,
+    "completion": "Story Mode",
+    "score": 9,
+    "grid": "assets/img/ps/ps.png"
+  },
+  {
+    "id": "bloodborne",
     "name": "Bloodborne",
     "status": "Finished",
     "platform": "Playstation 4",
@@ -164,7 +151,61 @@
     "year": 2024,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/ps-grid.webp",
-    "hero": "assets/img/ps-hero.webp"
+    "grid": "assets/img/ps/bloodborne.webp"
+  },
+  {
+    "id": "gow-2018",
+    "name": "God of War (2018)",
+    "status": "Whitelist",
+    "platform": "Playstation 4",
+    "playedOn": null,
+    "year": null,
+    "completion": null,
+    "score": null,
+    "grid": "assets/img/ps/gow-2018.webp"
+  },
+  {
+    "id": "spider-man",
+    "name": "Marvel's Spider-Man",
+    "status": "Whitelist",
+    "platform": "Playstation 4",
+    "playedOn": null,
+    "year": null,
+    "completion": null,
+    "score": null,
+    "grid": "assets/img/ps/spider-man.webp"
+  },
+  {
+    "id": "cod-bo1-ps4",
+    "name": "Call of Duty Black Ops",
+    "status": "Whitelist",
+    "platform": "Playstation 4",
+    "playedOn": null,
+    "year": null,
+    "completion": null,
+    "score": null,
+    "grid": "assets/img/ps/cod-bo1.webp"
+  },
+  {
+    "id": "cod-bo2-ps4",
+    "name": "Call of Duty Black Ops II",
+    "status": "Whitelist",
+    "platform": "Playstation 4",
+    "playedOn": null,
+    "year": null,
+    "completion": null,
+    "score": null,
+    "grid": "assets/img/ps/cod-bo2.webp"
+  },
+  {
+    "id": "cod-mw3-2023",
+    "name": "Call of Duty Modern Warfare III",
+    "status": "Whitelist",
+    "platform": "Playstation 4",
+    "playedOn": null,
+    "year": null,
+    "completion": null,
+    "score": null,
+    "grid": "assets/img/ps/cod-mw3-2023.webp"
   }
 ]

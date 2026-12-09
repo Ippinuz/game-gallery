@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
   <meta charset="UTF-8">
@@ -14,13 +14,64 @@
   <title>Game Gallery</title>
 </head>
 
-<body>
-  <div class="container">
-    <a class="back" href="index.html">Back</a>
-    <main id="game"></main>
-    <script src="assets/js/data.js"></script>
-    <script src="assets/js/game.js"></script>
-  </div>
+<body class="container">
+  <a class="back" href="index.html">Back</a>
+  <main id="game"></main>
+  <p class="message" id="not-found" hidden>Game not found.</p>
+  <p class="message" id="load-error" hidden>Could not load the game.</p>
+
+  <!-- Fields without a value in the JSON are hidden. Cards with data-card hide as a whole. -->
+  <template id="game-template">
+    <article class="game-page">
+      <img class="game-cover" data-field="grid">
+
+      <header class="game-head">
+        <div class="game-title">
+          <h1 data-field="name"></h1>
+          <span class="game-status" data-field="status"></span>
+        </div>
+        <div class="game-platforms"></div>
+      </header>
+
+      <div class="game-cards">
+        <div class="game-card" data-card>
+          <span class="game-card-label">Platform</span>
+          <h4 data-field="platform"></h4>
+        </div>
+        <div class="game-card" data-card>
+          <span class="game-card-label">Played on</span>
+          <h4 data-field="playedOn"></h4>
+        </div>
+        <div class="game-card" data-card>
+          <span class="game-card-label">Year</span>
+          <h4 data-field="year"></h4>
+        </div>
+        <div class="game-card" data-card>
+          <span class="game-card-label">My score</span>
+          <h4><span data-field="score"></span><small>/10</small></h4>
+        </div>
+        <div class="game-card" data-card>
+          <span class="game-card-label">Completion</span>
+          <h4 data-field="completion"></h4>
+        </div>
+        <div class="game-card" data-card>
+          <span class="game-card-label">Genre</span>
+          <h4 data-field="genre"></h4>
+        </div>
+        <div class="game-card" data-card>
+          <span class="game-card-label">Developer</span>
+          <h4 data-field="developer"></h4>
+        </div>
+        <div class="game-card" data-card>
+          <span class="game-card-label">Publisher</span>
+          <h4 data-field="publisher"></h4>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/game.js"></script>
 </body>
 
 </html>

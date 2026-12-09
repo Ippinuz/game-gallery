@@ -14,7 +14,7 @@
   <title>Game Gallery</title>
 </head>
 
-<body>
+<body class="container">
   <div class="filters">
     <input type="text" id="search" placeholder="Search game...">
     <select id="filter-status">
@@ -29,6 +29,23 @@
   </div>
 
   <div id="gallery"></div>
+  <p class="message" id="empty" hidden>No games found.</p>
+  <p class="message" id="load-error" hidden>Could not load the games. Check the files in assets/data.</p>
+
+  <template id="card-template">
+    <a class="card-link">
+      <article>
+        <div class="card-img">
+          <img data-field="grid" loading="lazy">
+        </div>
+        <div class="card-game-title">
+          <h3 data-field="name"></h3>
+          <span data-field="platform"></span>
+        </div>
+      </article>
+    </a>
+  </template>
+
   <script src="assets/js/data.js"></script>
   <script src="assets/js/main.js"></script>
 </body>

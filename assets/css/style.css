@@ -10,13 +10,20 @@
     --accent-hover: #86E4F6;
     --line-2: #262A31;
     --ring: #3A3F48;
-    --xbox: #017F01;
-    --ps: #013088;
     --font: "Chakra Petch", sans-serif;
-    --h2: 32px;
-    --h3: 20px;
-    --body: 16px;
-    --legend: 13px;
+    --h1: 54px;
+    --h2: 40px;
+    --h3: 32px;
+    --h4: 28px;
+    --h5: 24px;
+    --h6: 18px;
+    --text-lg: 18px;
+    --text-md: 16px;
+    --platinum: #ffeba8;
+    --whitelist: #a8ebff;
+    --text-sm: 14px;
+    --text-xs: 12px;
+    --animation: all 200ms ease;
 }
 
 /* reset */
@@ -25,15 +32,17 @@
 *::after {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
 }
 
 body {
     font-family: var(--font);
     background: var(--bg);
     color: var(--text);
-    margin: 0 auto;
-    max-width: 1200px;
-    padding: 96px 15px;
 }
 
 img {
@@ -41,65 +50,21 @@ img {
     object-fit: cover;
 }
 
-#gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    justify-content: center;
-    gap: 24px;
+/* layout */
+.container {
+    width: min(1140px, 100% - 48px);
+    margin: 0 auto;
+    padding: 96px 0;
 }
 
-/* card game */
-.card-game-link {
-    position: relative;
-    transition: all 200ms ease;
-}
-
-.card-game-link:hover {
-    transform: translateY(-4px);
-}
-
-.card-game {
-    overflow: hidden;
-    border-radius: 8px;
-    transition: all ease .2s;
-}
-
-.card-game-img img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 8px;
-    overflow: hidden;
-    transition: all 200ms ease;
-}
-
-.card-game-img img:hover {
-    opacity: .8;
-}
-
-.card-game-title {
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: column;
-    justify-content: center;
-    font-size: --body;
-    font-weight: 600;
-    margin: 8px;
-}
-
-.card-game-title h3 {
-    font-size: var(--body);
-    max-width: calc(180px - 16px);
-}
-
-.card-game-title span {
-    font-size: var(--legend);
+.message {
     color: var(--muted);
 }
 
 /* filters */
 .filters {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: end;
     gap: 16px;
@@ -124,19 +89,59 @@ img {
     max-width: 250px;
 }
 
-/* card link */
-.card-game-link {
+/* gallery */
+#gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 24px;
+}
+
+.card-link {
     display: block;
     color: inherit;
     text-decoration: none;
+    transition: var(--animation);
 }
 
+.card-link:hover {
+    transform: translateY(-4px);
+}
+
+.card-img img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    border-radius: 8px;
+    transition: var(--animation);
+}
+
+.card-img img:hover {
+    opacity: .8;
+}
+
+.card-game-title {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-weight: 600;
+    margin: 8px;
+}
+
+.card-game-title h3 {
+    font-size: var(--text-md);
+}
+
+.card-game-title span {
+    font-size: var(--text-sm);
+    color: var(--muted);
+}
+
+/* game page */
 .back {
     display: flex;
     margin-bottom: 24px;
     color: var(--muted);
     text-decoration: none;
-    transition: all 200ms ease;
+    transition: var(--animation);
 }
 
 .back:hover {
@@ -144,149 +149,180 @@ img {
 }
 
 .game-page {
-    position: relative;
-    min-height: 651px;
+    display: grid;
+    grid-template-columns: 216px 1fr;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "cover head"
+        "cover cards";
+    gap: 24px 32px;
+    align-items: start;
 }
 
-.game-hero {
-    position: relative;
-    height: 415px;
-    border-radius: 24px;
-    overflow: hidden;
-    background: var(--dark-2);
+.game-cover {
+    grid-area: cover;
+    width: 216px;
+    aspect-ratio: 2 / 3;
+    border-radius: 16px;
 }
 
-.game-hero img {
-    width: 100%;
-    height: 100%;
-}
-
-.game-hero::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    /* background: linear-gradient(to top, rgba(10, 10, 10, 0.8) 0%, rgba(10, 10, 10, 0) 55%); */
-    background: #0E0F12;
-    background: linear-gradient(0deg, rgba(14, 15, 18, 1) 0%, rgba(14, 15, 18, 0.5) 50%, rgba(14, 15, 18, 0) 100%);
-}
-
-.game-title {
-    position: absolute;
-    left: 304px;
-    bottom: 24px;
-    z-index: 1;
-    display: flex;
-    align-items: baseline;
-    gap: 12px;
+.game-head {
+    grid-area: head;
 }
 
 .game-title {
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
 }
 
-.game-title h2 {
-    font-size: 40px;
+.game-title h1 {
+    font-size: var(--h2);
     line-height: 1.1;
 }
 
-.game-release {
+.game-status {
     font-size: var(--text-sm);
-    padding: 2px 8px;
-    border-radius: 8px;
-    background: rgba(0, 0, 0, 0.4);
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 99px;
+    background: var(--accent);
+    color: var(--bg);
 }
 
-.game-page-grid {
-    position: absolute;
-    left: 64px;
-    top: 331px;
-    z-index: 2;
-    width: 216px;
-    height: 320px;
-    border-radius: 16px;
+.game-status[data-value="Platinum"] {
+    background: var(--platinum);
+}
+
+.game-status[data-value="Whitelist"] {
+    background: var(--whitelist);
+}
+
+
+.game-platforms {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+    font-size: var(--text-lg);
+    color: var(--muted);
+}
+
+.game-platforms:empty {
+    display: none;
 }
 
 .game-cards {
-    margin: 24px 0 0 304px;
+    grid-area: cards;
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 24px;
+    gap: 16px;
 }
 
 .game-card {
-    height: 100px;
+    min-height: 100px;
     background: var(--surface);
     border: 1px solid var(--line-2);
     border-radius: 16px;
-    padding: 0 24px;
+    padding: 12px 24px;
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
 
+.game-card-label {
+    font-size: var(--text-sm);
+    color: var(--muted);
+}
+
 .game-card h4 {
-    font-size: var(--h3);
+    font-size: var(--text-lg);
     font-weight: 600;
 }
 
-.game-card span {
-    font-size: var(--legend);
-    color: var(--muted);
-}
-
 .game-card small {
-    font-size: var(--legend);
+    font-size: var(--text-sm);
     color: var(--muted);
 }
 
-@media (max-width: 900px) {
+/* tablet */
+@media (max-width: 1024px) {
+    .container {
+        padding: 64px 0;
+    }
+
+    #gallery {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    }
+
     .game-page {
-        min-height: 0;
+        grid-template-columns: 160px 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "cover head"
+            "cards cards";
     }
 
-    .game-hero {
-        height: 260px;
+    .game-cover {
+        width: 160px;
     }
 
-    .game-title {
-        left: 24px;
+    .game-head {
+        align-self: center;
     }
 
-    .game-title h2 {
-        font-size: 28px;
+    .game-title h1 {
+        font-size: var(--h3);
     }
+}
 
-    .game-page-grid {
-        position: static;
-        margin: -80px 0 0 24px;
-        width: 140px;
-        height: 208px;
-    }
-
-    .game-cards {
-        margin: 24px 0 0;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+/* mobile */
+@media (max-width: 600px) {
+    .container {
+        width: calc(100% - 32px);
+        padding: 32px 0 48px;
     }
 
     .filters {
         flex-direction: column;
+        align-items: stretch;
     }
-}
 
-@media (max-width: 600px) {
+    .filters input {
+        max-width: none;
+    }
+
     #gallery {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
     }
-}
 
-[data-status="Finished"] {
-    background: var(--accent);
-    font-size: var(--legend);
-    font-weight: 600;
-    padding: 8px 16px;
-    border-radius: 99px;
-    color: var(--bg);
+    .game-page {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "cover"
+            "head"
+            "cards";
+        gap: 16px;
+    }
+
+    .game-cover {
+        width: 100%;
+        height: 220px;
+        aspect-ratio: auto;
+        object-position: center 20%;
+    }
+
+    .game-head {
+        align-self: start;
+    }
+
+    .game-title h1 {
+        font-size: var(--h4);
+    }
+
+    .game-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
 }

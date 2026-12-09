@@ -1,101 +1,5 @@
 [
   {
-    "id": "bf1-xbox",
-    "name": "Battlefield 1",
-    "status": "Finished",
-    "platform": "Xbox One",
-    "playedOn": "PC",
-    "year": 2022,
-    "completion": "Story Mode",
-    "score": 9,
-    "grid": "assets/img/grids/xbox/bf1-grid.webp",
-    "hero": "assets/img/heros/xbox/bf1-hero.webp"
-  },
-  {
-    "id": "bf4-xbox",
-    "name": "Battlefield 4",
-    "status": "Finished",
-    "platform": "Xbox One",
-    "playedOn": "PC",
-    "year": 2022,
-    "completion": "Story Mode",
-    "score": 10,
-    "grid": "assets/img/grids/xbox/bf4-grid.webp",
-    "hero": "assets/img/heros/xbox/bf4-hero.webp"
-  },
-  {
-    "id": "bfv-xbox",
-    "name": "Battlefield v",
-    "status": "Finished",
-    "platform": "Xbox One",
-    "playedOn": "PC",
-    "year": 2022,
-    "completion": "Story Mode",
-    "score": 7,
-    "grid": "assets/img/grids/xbox/bfv-grid.webp",
-    "hero": "assets/img/heros/xbox/bfv-hero.webp"
-  },
-  {
-    "id": "crack-3",
-    "name": "Crackdown 3",
-    "status": "Finished",
-    "platform": "Xbox One",
-    "playedOn": "PC",
-    "year": 2022,
-    "completion": "Story Mode",
-    "score": 6,
-    "grid": "assets/img/grids/xbox/crack-3-grid.webp",
-    "hero": "assets/img/heros/xbox/crack-3-hero.webp"
-  },
-  {
-    "id": "army-two",
-    "name": "Army of Two",
-    "status": "Finished",
-    "platform": "Xbox 360",
-    "playedOn": "Xbox 360",
-    "year": 2018,
-    "completion": "Story Mode",
-    "score": 6,
-    "grid": "assets/img/xbox-grid.webp",
-    "hero": "assets/img/xbox-hero.webp"
-  },
-  {
-    "id": "ac-3",
-    "name": "Assassin's Creed III",
-    "status": "Finished",
-    "platform": "Xbox 360",
-    "playedOn": "Xbox 360",
-    "year": 2018,
-    "completion": "Story Mode",
-    "score": 7,
-    "grid": "assets/img/xbox-grid.webp",
-    "hero": "assets/img/xbox-hero.webp"
-  },
-  {
-    "id": "ac-rogue",
-    "name": "Assassin's Creed Rogue",
-    "status": "Finished",
-    "platform": "Xbox 360",
-    "playedOn": "Xbox 360",
-    "year": 2018,
-    "completion": "Story Mode",
-    "score": 8,
-    "grid": "assets/img/xbox-grid.webp",
-    "hero": "assets/img/xbox-hero.webp"
-  },
-  {
-    "id": "bf3-xbox",
-    "name": "Battlefield 3",
-    "status": "Finished",
-    "platform": "Xbox 360",
-    "playedOn": "Xbox 360",
-    "year": 2017,
-    "completion": "Story Mode",
-    "score": 10,
-    "grid": "assets/img/xbox-grid.webp",
-    "hero": "assets/img/xbox-hero.webp"
-  },
-  {
     "id": "bf-bc-2",
     "name": "Battlefield Bad Company 2",
     "status": "Finished",
@@ -104,56 +8,7 @@
     "year": 2016,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/xbox-grid.webp",
-    "hero": "assets/img/xbox-hero.webp"
-  },
-  {
-    "id": "battle-pacific",
-    "name": "Battlestation Pacific",
-    "status": "Finished",
-    "platform": "Xbox 360",
-    "playedOn": "Xbox 360",
-    "year": 2023,
-    "completion": "Story Mode",
-    "score": 9,
-    "grid": "assets/img/xbox-grid.webp",
-    "hero": "assets/img/xbox-hero.webp"
-  },
-  {
-    "id": "bl2-xbox",
-    "name": "Borderlands 2",
-    "status": "Platinum",
-    "platform": "Xbox 360",
-    "playedOn": "Xbox 360",
-    "year": 2017,
-    "completion": "Platinum",
-    "score": 10,
-    "grid": "assets/img/grids/xbox/bl2-grid.webp",
-    "hero": "assets/img/heros/xbox/bl2-hero.webp"
-  },
-  {
-    "id": "cod-4-xbox",
-    "name": "Call of Duty 4 Modern Warfare",
-    "status": "Platinum",
-    "platform": "Xbox 360",
-    "playedOn": "Xbox 360",
-    "year": 2017,
-    "completion": "Story Mode",
-    "score": 10,
-    "grid": "assets/img/grids/xbox/cod-4-grid.webp",
-    "hero": "assets/img/heros/xbox/cod-4-hero.webp"
-  },
-  {
-    "id": "cod-bo2",
-    "name": "Call of Duty Black Ops II",
-    "status": "Platinum",
-    "platform": "Xbox 360",
-    "playedOn": "Xbox 360",
-    "year": 2018,
-    "completion": "Platinum",
-    "score": 9,
-    "grid": "assets/img/xbox-grid.webp",
-    "hero": "assets/img/xbox-hero.webp"
+    "grid": "assets/img/xbox/bf-bc2.webp"
   },
   {
     "id": "cod-bo1",
@@ -164,8 +19,7 @@
     "year": 2016,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/xbox-grid.webp",
-    "hero": "assets/img/xbox-hero.webp"
+    "grid": "assets/img/xbox/cod-bo1.webp"
   },
   {
     "id": "cod-mw2",
@@ -174,10 +28,9 @@
     "platform": "Xbox 360",
     "playedOn": "Xbox 360",
     "year": 2016,
-    "completion": "Story Mode",
+    "completion": "Platinum",
     "score": 10,
-    "grid": "assets/img/xbox-grid.webp",
-    "hero": "assets/img/xbox-hero.webp"
+    "grid": "assets/img/xbox/cod-mw2.webp"
   },
   {
     "id": "cod-mw3",
@@ -188,8 +41,337 @@
     "year": 2016,
     "completion": "Platinum",
     "score": 10,
-    "grid": "assets/img/xbox-grid.webp",
-    "hero": "assets/img/xbox-hero.webp"
+    "grid": "assets/img/xbox/cod-mw3.webp"
+  },
+  {
+    "id": "ds",
+    "name": "Dark Souls",
+    "status": "Platinum",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2016,
+    "completion": "Story Mode",
+    "score": 10,
+    "grid": "assets/img/xbox/ds.webp"
+  },
+  {
+    "id": "forza",
+    "name": "Forza Horizon",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2016,
+    "completion": "Story Mode",
+    "score": 10,
+    "grid": "assets/img/xbox/forza.webp"
+  },
+  {
+    "id": "bf3-xbox",
+    "name": "Battlefield 3",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2017,
+    "completion": "Story Mode",
+    "score": 10,
+    "grid": "assets/img/xbox/bf3.webp"
+  },
+  {
+    "id": "border2-xbox",
+    "name": "Borderlands 2",
+    "status": "Platinum",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2017,
+    "completion": "Platinum",
+    "score": 10,
+    "grid": "assets/img/xbox/border2.webp"
+  },
+  {
+    "id": "cod4-xbox",
+    "name": "Call of Duty 4 Modern Warfare",
+    "status": "Platinum",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2017,
+    "completion": "Story Mode",
+    "score": 10,
+    "grid": "assets/img/xbox/cod4.webp"
+  },
+  {
+    "id": "ds-2",
+    "name": "Dark Souls II",
+    "status": "Platinum",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2017,
+    "completion": "Story Mode",
+    "score": 10,
+    "grid": "assets/img/xbox/ds2.webp"
+  },
+  {
+    "id": "grid2",
+    "name": "Grid 2",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2017,
+    "completion": "Story Mode",
+    "score": 8,
+    "grid": "assets/img/xbox/grid2.webp"
+  },
+  {
+    "id": "kane-lynch-2",
+    "name": "Kane & Lynch 2: Dog Days",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2017,
+    "completion": "Story Mode",
+    "score": 5,
+    "grid": "assets/img/xbox/kane-lynch-2.webp"
+  },
+  {
+    "id": "lego-pirates",
+    "name": "LEGO Pirates of the Caribbean",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2017,
+    "completion": "Story Mode",
+    "score": 7,
+    "grid": "assets/img/xbox/lego-pirates.webp"
+  },
+  {
+    "id": "army-two",
+    "name": "Army of Two",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2018,
+    "completion": "Story Mode",
+    "score": 6,
+    "grid": "assets/img/xbox/army-two.webp"
+  },
+  {
+    "id": "ac3",
+    "name": "Assassin's Creed III",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2018,
+    "completion": "Story Mode",
+    "score": 7,
+    "grid": "assets/img/xbox/ac3.webp"
+  },
+  {
+    "id": "cod-bo2",
+    "name": "Call of Duty Black Ops II",
+    "status": "Platinum",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2018,
+    "completion": "Platinum",
+    "score": 9,
+    "grid": "assets/img/xbox/cod-bo2.webp"
+  },
+  {
+    "id": "splinter-cell-con",
+    "name": "Tom Clancy's Splinter Cell Conviction",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2018,
+    "completion": "Story Mode",
+    "score": 10,
+    "grid": "assets/img/xbox/splinter-cell-c.webp"
+  },
+  {
+    "id": "vanquish",
+    "name": "Vanquish",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2018,
+    "completion": "Story Mode",
+    "score": 8,
+    "grid": "assets/img/xbox/vanquish.webp"
+  },
+  {
+    "id": "crack",
+    "name": "Crackdown",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2019,
+    "completion": "Story Mode",
+    "score": 7,
+    "grid": "assets/img/xbox/crack.webp"
+  },
+  {
+    "id": "crack2",
+    "name": "Crackdown 2",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2019,
+    "completion": "Story Mode",
+    "score": 6,
+    "grid": "assets/img/xbox/crack2.webp"
+  },
+  {
+    "id": "dead2",
+    "name": "Dead Space 2",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2019,
+    "completion": "Story Mode",
+    "score": 8,
+    "grid": "assets/img/xbox/dead2.webp"
+  },
+  {
+    "id": "dirt3",
+    "name": "Dirt",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2019,
+    "completion": "Story Mode",
+    "score": 8,
+    "grid": "assets/img/xbox/dirt3.webp"
+  },
+  {
+    "id": "ed-ia",
+    "name": "Earth Defense Force: Insect Armageddon",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2019,
+    "completion": "Story Mode",
+    "score": 7,
+    "grid": "assets/img/xbox/edf-ia.webp"
+  },
+  {
+    "id": "fc2",
+    "name": "Far Cry 2",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2019,
+    "completion": "Story Mode",
+    "score": 10,
+    "grid": "assets/img/xbox/fc2.webp"
+  },
+  {
+    "id": "fc3-bd",
+    "name": "Far Cry 3 Blood Dragon",
+    "status": "Platinum",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2019,
+    "completion": "Story Mode",
+    "score": 9,
+    "grid": "assets/img/xbox/fc3-bd.webp"
+  },
+  {
+    "id": "fs15",
+    "name": "Farming Simulator 15",
+    "status": "Platinum",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2019,
+    "completion": "Platinum",
+    "score": 8,
+    "grid": "assets/img/xbox/fs15.webp"
+  },
+  {
+    "id": "gta-sa",
+    "name": "Grand Theft Auto: San Andreas",
+    "status": "Platinum",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2019,
+    "completion": "Platinum",
+    "score": 10,
+    "grid": "assets/img/xbox/gta-sa.webp"
+  },
+  {
+    "id": "re5-xbox",
+    "name": "Resident Evil 5",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2019,
+    "completion": "Story Mode",
+    "score": 10,
+    "grid": "assets/img/xbox/re5.webp"
+  },
+  {
+    "id": "bf1-xbox",
+    "name": "Battlefield 1",
+    "status": "Finished",
+    "platform": "Xbox One",
+    "playedOn": "PC",
+    "year": 2022,
+    "completion": "Story Mode",
+    "score": 9,
+    "grid": "assets/img/xbox/xbox.png"
+  },
+  {
+    "id": "bf4-xbox",
+    "name": "Battlefield 4",
+    "status": "Finished",
+    "platform": "Xbox One",
+    "playedOn": "PC",
+    "year": 2022,
+    "completion": "Story Mode",
+    "score": 10,
+    "grid": "assets/img/xbox/bf4.webp"
+  },
+  {
+    "id": "bfv-xbox",
+    "name": "Battlefield V",
+    "status": "Finished",
+    "platform": "Xbox One",
+    "playedOn": "PC",
+    "year": 2022,
+    "completion": "Story Mode",
+    "score": 7,
+    "grid": "assets/img/xbox/bfv.webp"
+  },
+  {
+    "id": "crack3",
+    "name": "Crackdown 3",
+    "status": "Finished",
+    "platform": "Xbox One",
+    "playedOn": "PC",
+    "year": 2022,
+    "completion": "Story Mode",
+    "score": 6,
+    "grid": "assets/img/xbox/crack3.webp"
+  },
+  {
+    "id": "ac-rogue",
+    "name": "Assassin's Creed Rogue",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2018,
+    "completion": "Story Mode",
+    "score": 8,
+    "grid": "assets/img/xbox/ac-rogue.webp"
+  },
+  {
+    "id": "battle-pacific",
+    "name": "Battlestation Pacific",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2023,
+    "completion": "Story Mode",
+    "score": 9,
+    "grid": "assets/img/xbox/battle-pacific.webp"
   },
   {
     "id": "cod-waw",
@@ -200,8 +382,7 @@
     "year": 2026,
     "completion": "Story Mode",
     "score": 8,
-    "grid": "assets/img/xbox-grid.webp",
-    "hero": "assets/img/xbox-hero.webp"
+    "grid": "assets/img/xbox/cod-waw.webp"
   },
   {
     "id": "coj-cartel",
@@ -212,7 +393,61 @@
     "year": 2024,
     "completion": "Story Mode",
     "score": 6,
-    "grid": "assets/img/xbox-grid.webp",
-    "hero": "assets/img/xbox-hero.webp"
+    "grid": "assets/img/xbox/coj-cartel.webp"
+  },
+  {
+    "id": "cars-2",
+    "name": "Cars 2 The Video Game",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2022,
+    "completion": "Story Mode",
+    "score": 6,
+    "grid": "assets/img/xbox/xbox.png"
+  },
+  {
+    "id": "dmc",
+    "name": "Devil May Cry",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2021,
+    "completion": "Story Mode",
+    "score": 9,
+    "grid": "assets/img/xbox/xbox.png"
+  },
+  {
+    "id": "dirt-2",
+    "name": "Dirt",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2026,
+    "completion": "Story Mode",
+    "score": 9,
+    "grid": "assets/img/xbox/xbox.png"
+  },
+  {
+    "id": "fear-3",
+    "name": "F.E.A.R 3",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2022,
+    "completion": "Story Mode",
+    "score": 8,
+    "grid": "assets/img/xbox/xbox.png"
+  },
+  {
+    "id": "fc4",
+    "name": "Far Cry 4",
+    "status": "Finished",
+    "platform": "Xbox 360",
+    "playedOn": "Xbox 360",
+    "year": 2020,
+    "completion": "Story Mode",
+    "score": 9,
+    "grid": "assets/img/xbox/xbox.png"
   }
 ]

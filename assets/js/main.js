@@ -1,4 +1,5 @@
 const gallery = document.getElementById("gallery");
+const emptyMessage = document.getElementById("empty");
 const search = document.getElementById("search");
 const filterPlatform = document.getElementById("filter-platform");
 const filterYear = document.getElementById("filter-year");
@@ -6,28 +7,16 @@ const filterStatus = document.getElementById("filter-status");
 
 let allGames = [];
 
-function render(list) {
-  if (list.length === 0) {
-    gallery.textContent = "No games found.";
-    return;
-  }
+function createCard(game) {
+  const card = cloneTemplate("card-template");
+  fillFields(card, game);
+  card.querySelector(".card-link").href = `game.html?id=${encodeURIComponent(game.id)}`;
+  return card;
+}
 
-  gallery.innerHTML = list
-    .map(
-      (game) => `
-    <a class="card-game-link" href="game.html?id=${game.id}">
-      <article class="card-game">
-        <div class="card-game-img">
-          <img src="${game.grid}" alt="${game.name}" loading="lazy">
-        </div>
-        <div class="card-game-title">
-          <h3>${game.name}</h3>
-         <span>${game.playedOn}</span>
-        </div>
-      </article>
-    </a>`
-    )
-    .join("");
+function render(list) {
+  gallery.replaceChildren(...list.map(createCard));
+  emptyMessage.hidden = list.length > 0;
 }
 
 function applyFilters() {
@@ -48,7 +37,7 @@ function applyFilters() {
 }
 
 function fillSelect(select, values) {
-  select.innerHTML += values.map((v) => `<option value="${v}">${v}</option>`).join("");
+  select.append(...values.map((value) => new Option(value, value)));
 }
 
 loadGames()
@@ -65,7 +54,7 @@ loadGames()
   })
   .catch((error) => {
     console.error(error);
-    gallery.textContent = "Could not load the games. Check the files in assets/data.";
+    document.getElementById("load-error").hidden = false;
   });
 
 search.addEventListener("input", applyFilters);

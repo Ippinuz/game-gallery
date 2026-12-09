@@ -13,3 +13,28 @@ function loadGames() {
     )
   ).then((lists) => lists.flat());
 }
+
+function cloneTemplate(id) {
+  return document.getElementById(id).content.cloneNode(true);
+}
+
+// Fills every [data-field] inside root with the matching value of the game.
+// No value: the element hides, or its whole card when it is inside a [data-card].
+function fillFields(root, game) {
+  root.querySelectorAll("[data-field]").forEach((el) => {
+    const value = game[el.dataset.field];
+
+    if (value == null || value === "") {
+      (el.closest("[data-card]") ?? el).hidden = true;
+      return;
+    }
+
+    if (el instanceof HTMLImageElement) {
+      el.src = value;
+      el.alt = game.name;
+    } else {
+      el.textContent = value;
+      el.dataset.value = value;
+    }
+  });
+}

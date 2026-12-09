@@ -8,8 +8,7 @@
     "year": 2025,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/grids/pc/bf4-grid.webp",
-    "hero": "assets/img/heros/pc/bf4-hero.webp"
+    "grid": "assets/img/grids/pc/bf4-grid.webp"
   },
   {
     "id": "bl2-steam",
@@ -20,8 +19,7 @@
     "year": 2026,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/grids/pc/bl2-grid.webp",
-    "hero": "assets/img/heros/pc/bl2-hero.webp"
+    "grid": "assets/img/grids/pc/bl2-grid.webp"
   },
   {
     "id": "cod-mw",
@@ -32,8 +30,7 @@
     "year": 2026,
     "completion": "Story Mode",
     "score": 7,
-    "grid": "assets/img/grids/pc/cod-mw-grid.webp",
-    "hero": "assets/img/heros/pc/cod-mw-hero.webp"
+    "grid": "assets/img/grids/pc/cod-mw-grid.webp"
   },
   {
     "id": "car-21",
@@ -44,8 +41,7 @@
     "year": 2026,
     "completion": "Platinum",
     "score": 8,
-    "grid": "assets/img/grids/pc/car-21-grid.webp",
-    "hero": "assets/img/heros/pc/car-21-hero.webp"
+    "grid": "assets/img/grids/pc/car-21-grid.webp"
   },
   {
     "id": "ds3",
@@ -56,8 +52,7 @@
     "year": 2026,
     "completion": "Story Mode",
     "score": 9,
-    "grid": "assets/img/grids/pc/ds3-grid.webp",
-    "hero": "assets/img/heros/pc/ds3-hero.webp"
+    "grid": "assets/img/grids/pc/ds3-grid.webp"
   },
   {
     "id": "dsr",
@@ -68,8 +63,7 @@
     "year": 2025,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/grids/pc/dsr-grid.webp",
-    "hero": "assets/img/heros/pc/dsr-hero.webp"
+    "grid": "assets/img/grids/pc/dsr-grid.webp"
   },
   {
     "id": "fc5",
@@ -80,8 +74,7 @@
     "year": 2025,
     "completion": "Story Mode",
     "score": 7,
-    "grid": "assets/img/grids/pc/fc5-grid.webp",
-    "hero": "assets/img/heros/pc/fc5-hero.webp"
+    "grid": "assets/img/grids/pc/fc5-grid.webp"
   },
   {
     "id": "grid-2",
@@ -92,8 +85,7 @@
     "year": 2026,
     "completion": "Story Mode",
     "score": 8,
-    "grid": "assets/img/grids/pc/grid-2-grid.webp",
-    "hero": "assets/img/heros/pc/grid-2-hero.webp"
+    "grid": "assets/img/grids/pc/grid-2-grid.webp"
   },
   {
     "id": "crew-2",
@@ -104,8 +96,7 @@
     "year": 2025,
     "completion": "Platinum",
     "score": 9,
-    "grid": "assets/img/grids/pc/crew-2-grid.webp",
-    "hero": "assets/img/heros/pc/crew-2-hero.webp"
+    "grid": "assets/img/grids/pc/crew-2-grid.webp"
   },
   {
     "id": "ghost-wild",
@@ -116,8 +107,7 @@
     "year": 2024,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/grids/pc/ghost-wild-grid.webp",
-    "hero": "assets/img/heros/pc/ghost-wild-hero.webp"
+    "grid": "assets/img/grids/pc/ghost-wild-grid.webp"
   },
   {
     "id": "bl1",
@@ -128,8 +118,7 @@
     "year": 2024,
     "completion": "Story Mode",
     "score": 7,
-    "grid": "assets/img/grids/pc/bl1-grid.webp",
-    "hero": "assets/img/heros/pc/bl1-hero.webp"
+    "grid": "assets/img/grids/pc/bl1-grid.webp"
   },
   {
     "id": "bl2-pirata",
@@ -140,8 +129,7 @@
     "year": 2024,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/grids/pc/bl2-grid.webp",
-    "hero": "assets/img/heros/pc/bl2-hero.webp"
+    "grid": "assets/img/grids/pc/bl2-grid.webp"
   },
   {
     "id": "cod-4-pirata",
@@ -152,8 +140,7 @@
     "year": 2025,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/grids/pc/cod-4-grid.webp",
-    "hero": "assets/img/heros/pc/cod-4-hero.webp"
+    "grid": "assets/img/grids/pc/cod-4-grid.webp"
   },
   {
     "id": "cod-mw2-cr",
@@ -164,8 +151,7 @@
     "year": 2025,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/grids/pc/cod-mw2-cr-grid.webp",
-    "hero": "assets/img/heros/pc/cod-mw2-cr-hero.webp"
+    "grid": "assets/img/grids/pc/cod-mw2-cr-grid.webp"
   },
   {
     "id": "powerwash",
@@ -176,8 +162,7 @@
     "year": 2025,
     "completion": "Story Mode",
     "score": 8,
-    "grid": "assets/img/grids/pc/powerwash-grid.webp",
-    "hero": "assets/img/heros/pc/powerwash-hero.webp"
+    "grid": "assets/img/grids/pc/powerwash-grid.webp"
   },
   {
     "id": "sr-22",
@@ -188,8 +173,7 @@
     "year": 2025,
     "completion": "Story Mode",
     "score": 7,
-    "grid": "assets/img/grids/pc/sr-22-grid.webp",
-    "hero": "assets/img/heros/pc/sr-22-hero.webp"
+    "grid": "assets/img/grids/pc/sr-22-grid.webp"
   },
   {
     "id": "black-pc",
@@ -200,7 +184,6 @@
     "year": 2026,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/grids/pc/black-grid.webp",
-    "hero": "assets/img/heros/pc/black-hero.webp"
+    "grid": "assets/img/grids/pc/black-grid.webp"
   }
 ]
