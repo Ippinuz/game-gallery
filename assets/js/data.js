@@ -1,5 +1,5 @@
 // To add a new platform: create assets/data/<name>.json and add the name here.
-const DATA_FILES = ["playstation", "xbox", "pc"];
+const DATA_FILES = ["playstation", "xbox", "xbox-360", "pc"];
 
 function loadGames() {
   return Promise.all(

@@ -20,7 +20,7 @@
     --text-lg: 18px;
     --text-md: 16px;
     --platinum: #ffeba8;
-    --whitelist: #a8ebff;
+    --whitelist: #55c446;
     --text-sm: 14px;
     --text-xs: 12px;
     --animation: all 200ms ease;
@@ -193,12 +193,21 @@ img {
 
 .game-status[data-value="Platinum"] {
     background: var(--platinum);
+    background: linear-gradient(135deg, #FFE27A, #E0A800);
 }
 
 .game-status[data-value="Whitelist"] {
     background: var(--whitelist);
 }
 
+.game-status[data-value="Archived"] {
+    background: var(--surface);
+    color: var(--text);
+}
+
+.card-link[data-status="Platinum"] .card-img img {
+    box-shadow: 0 0 0 2px var(--platinum), 0 0 16px rgba(245, 197, 66, 0.35);
+}
 
 .game-platforms {
     display: flex;

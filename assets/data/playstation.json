@@ -5,10 +5,11 @@
     "status": "Finished",
     "platform": "Playstation",
     "playedOn": "PC",
+    "start": null,
     "year": 2023,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/ps/ace-2.webp"
+    "grid": "assets/img/ps/ps1/ace-2.webp"
   },
   {
     "id": "black-ps",
@@ -19,7 +20,7 @@
     "year": 2023,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/ps/black.webp"
+    "grid": "assets/img/ps/ps2/black.webp"
   },
   {
     "id": "dbz-budokai-3",
@@ -30,18 +31,18 @@
     "year": 2023,
     "completion": "Story Mode",
     "score": 7,
-    "grid": "assets/img/ps/dbz-budokai-3.webp"
+    "grid": "assets/img/ps/ps2/dbz-budokai-3.webp"
   },
   {
     "id": "cdz-hades",
-    "name": "Saint Seiya The Hades 2",
+    "name": "Saint Seiya The Hades",
     "status": "Finished",
     "platform": "Playstation 2",
     "playedOn": "Playstation 2",
     "year": 2023,
     "completion": "Story Mode",
     "score": 7,
-    "grid": "assets/img/ps/ps.png"
+    "grid": "assets/img/ps/ps2/ss-hades.webp"
   },
   {
     "id": "cod-finest",
@@ -52,7 +53,7 @@
     "year": 2023,
     "completion": "Story Mode",
     "score": 5,
-    "grid": "assets/img/ps/cod-finest.webp"
+    "grid": "assets/img/ps/ps2/cod-finest.webp"
   },
   {
     "id": "nfs-mw",
@@ -63,7 +64,7 @@
     "year": 2023,
     "completion": "Story Mode",
     "score": 8,
-    "grid": "assets/img/ps/ps.png"
+    "grid": "assets/img/ps/ps2/nfs-mw.webp"
   },
   {
     "id": "gow",
@@ -74,7 +75,7 @@
     "year": 2023,
     "completion": "Story Mode",
     "score": 8,
-    "grid": "assets/img/ps/ps.png"
+    "grid": "assets/img/ps/ps2/gow.webp"
   },
   {
     "id": "25-life",
@@ -85,7 +86,7 @@
     "year": 2023,
     "completion": "Story Mode",
     "score": 6,
-    "grid": "assets/img/ps/25-life.webp"
+    "grid": "assets/img/ps/ps2/25-life.webp"
   },
   {
     "id": "cod-2-big",
@@ -96,7 +97,7 @@
     "year": 2024,
     "completion": "Story Mode",
     "score": 6,
-    "grid": "assets/img/ps/cod-2-big.webp"
+    "grid": "assets/img/ps/ps2/cod-2-big.webp"
   },
   {
     "id": "ace-4",
@@ -107,7 +108,7 @@
     "year": 2023,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/ps/ace-4.webp"
+    "grid": "assets/img/ps/ps2/ace-4.webp"
   },
   {
     "id": "nfs-u2",
@@ -118,7 +119,7 @@
     "year": 2024,
     "completion": "Story Mode",
     "score": 8,
-    "grid": "assets/img/ps/ps.png"
+    "grid": "assets/img/ps/ps2/nfs-u2.webp"
   },
   {
     "id": "true-crime",
@@ -129,7 +130,7 @@
     "year": 2023,
     "completion": "Story Mode",
     "score": 6,
-    "grid": "assets/img/ps/ps.png"
+    "grid": "assets/img/ps/ps2/true-crime.webp"
   },
   {
     "id": "gow-2",
@@ -140,7 +141,7 @@
     "year": 2023,
     "completion": "Story Mode",
     "score": 9,
-    "grid": "assets/img/ps/ps.png"
+    "grid": "assets/img/ps/ps2/gow-2.webp"
   },
   {
     "id": "bloodborne",
@@ -151,7 +152,7 @@
     "year": 2024,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/ps/bloodborne.webp"
+    "grid": "assets/img/ps/ps4/bloodborne.webp"
   },
   {
     "id": "gow-2018",
@@ -162,7 +163,7 @@
     "year": null,
     "completion": null,
     "score": null,
-    "grid": "assets/img/ps/gow-2018.webp"
+    "grid": "assets/img/ps/ps4/gow-2018.webp"
   },
   {
     "id": "spider-man",
@@ -173,7 +174,7 @@
     "year": null,
     "completion": null,
     "score": null,
-    "grid": "assets/img/ps/spider-man.webp"
+    "grid": "assets/img/ps/ps4/spider-man.webp"
   },
   {
     "id": "cod-bo1-ps4",
@@ -184,7 +185,7 @@
     "year": null,
     "completion": null,
     "score": null,
-    "grid": "assets/img/ps/cod-bo1.webp"
+    "grid": "assets/img/ps/ps4/cod-bo1.webp"
   },
   {
     "id": "cod-bo2-ps4",
@@ -195,7 +196,7 @@
     "year": null,
     "completion": null,
     "score": null,
-    "grid": "assets/img/ps/cod-bo2.webp"
+    "grid": "assets/img/ps/ps4/cod-bo2.webp"
   },
   {
     "id": "cod-mw3-2023",
@@ -206,6 +207,6 @@
     "year": null,
     "completion": null,
     "score": null,
-    "grid": "assets/img/ps/cod-mw3-2023.webp"
+    "grid": "assets/img/ps/ps4/cod-mw3-2023.webp"
   }
 ]

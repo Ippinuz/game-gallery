@@ -11,6 +11,7 @@ function createCard(game) {
   const card = cloneTemplate("card-template");
   fillFields(card, game);
   card.querySelector(".card-link").href = `game.html?id=${encodeURIComponent(game.id)}`;
+  card.querySelector(".card-link").dataset.status = game.status;
   return card;
 }
 
