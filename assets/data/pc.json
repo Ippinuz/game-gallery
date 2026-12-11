@@ -1,69 +1,27 @@
 [
   {
-    "id": "ghost-wild",
-    "name": "Tom Clancy's Ghost Recon Wildlands",
-    "status": "Finished",
-    "platform": "PC",
-    "playedOn": "Steam",
-    "year": 2024,
-    "completion": "Story Mode",
-    "score": 10,
-    "grid": "assets/img/grids/pc/ghost-wild-grid.webp"
-  },
-  {
     "id": "bf4-steam",
     "name": "Battlefield 4",
     "status": "Finished",
     "platform": "PC",
     "playedOn": "Steam",
+    "start": null,
     "year": 2025,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/grids/pc/bf4-grid.webp"
+    "grid": "assets/img/pc/steam/bf4.webp"
   },
   {
-    "id": "dsr",
-    "name": "Dark Souls Remastered",
-    "status": "Finished",
-    "platform": "PC",
-    "playedOn": "Steam",
-    "year": 2025,
-    "completion": "Story Mode",
-    "score": 10,
-    "grid": "assets/img/grids/pc/dsr-grid.webp"
-  },
-  {
-    "id": "fc5",
-    "name": "Far Cry 5",
-    "status": "Finished",
-    "platform": "PC",
-    "playedOn": "Steam",
-    "year": 2025,
-    "completion": "Story Mode",
-    "score": 7,
-    "grid": "assets/img/grids/pc/fc5-grid.webp"
-  },
-  {
-    "id": "crew-2",
-    "name": "The Crew 2",
-    "status": "Finished",
-    "platform": "PC",
-    "playedOn": "Steam",
-    "year": 2025,
-    "completion": "Platinum",
-    "score": 9,
-    "grid": "assets/img/grids/pc/crew-2-grid.webp"
-  },
-  {
-    "id": "bl2-steam",
+    "id": "border-2steam",
     "name": "Borderlands 2",
     "status": "Finished",
     "platform": "PC",
     "playedOn": "Steam",
+    "start": null,
     "year": 2026,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/grids/pc/bl2-grid.webp"
+    "grid": "assets/img/pc/steam/border-2.webp"
   },
   {
     "id": "cod-mw",
@@ -71,21 +29,23 @@
     "status": "Finished",
     "platform": "PC",
     "playedOn": "Steam",
+    "start": null,
     "year": 2026,
     "completion": "Story Mode",
     "score": 7,
-    "grid": "assets/img/grids/pc/cod-mw-grid.webp"
+    "grid": "assets/img/pc/steam/cod-mw.webp"
   },
   {
     "id": "car-21",
-    "name": "Car Mechanic Simulator 21 🏆",
-    "status": "Finished",
+    "name": "Car Mechanic Simulator 21",
+    "status": "Platinum",
     "platform": "PC",
     "playedOn": "Steam",
+    "start": null,
     "year": 2026,
     "completion": "Platinum",
     "score": 8,
-    "grid": "assets/img/grids/pc/car-21-grid.webp"
+    "grid": "assets/img/pc/steam/car-21.webp"
   },
   {
     "id": "ds3",
@@ -93,10 +53,35 @@
     "status": "Finished",
     "platform": "PC",
     "playedOn": "Steam",
+    "start": null,
     "year": 2026,
     "completion": "Story Mode",
     "score": 9,
-    "grid": "assets/img/grids/pc/ds3-grid.webp"
+    "grid": "assets/img/pc/steam/ds3.webp"
+  },
+  {
+    "id": "dsr",
+    "name": "Dark Souls Remastered",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "Steam",
+    "start": null,
+    "year": 2025,
+    "completion": "Story Mode",
+    "score": 10,
+    "grid": "assets/img/pc/steam/ds-remaster.webp"
+  },
+  {
+    "id": "fc5",
+    "name": "Far Cry 5",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "Steam",
+    "start": null,
+    "year": 2025,
+    "completion": "Story Mode",
+    "score": 7,
+    "grid": "assets/img/pc/steam/fc5.webp"
   },
   {
     "id": "grid-2",
@@ -107,10 +92,33 @@
     "year": 2026,
     "completion": "Story Mode",
     "score": 8,
-    "grid": "assets/img/grids/pc/grid-2-grid.webp"
+    "grid": "assets/img/pc/steam/grid-2.webp"
   },
   {
-    "id": "bl1",
+    "id": "crew-2",
+    "name": "The Crew 2",
+    "status": "Platinum",
+    "platform": "PC",
+    "playedOn": "Steam",
+    "start": null,
+    "year": 2025,
+    "completion": "Platinum",
+    "score": 9,
+    "grid": "assets/img/pc/steam/crew-2.webp"
+  },
+  {
+    "id": "ghost-wild",
+    "name": "Tom Clancy's Ghost Recon Wildlands",
+    "status": "Finished",
+    "platform": "PC",
+    "playedOn": "Steam",
+    "year": 2024,
+    "completion": "Story Mode",
+    "score": 10,
+    "grid": "assets/img/pc/steam/ghost-wild.webp"
+  },
+  {
+    "id": "borderlands",
     "name": "Borderlands",
     "status": "Finished",
     "platform": "PC",
@@ -118,10 +126,10 @@
     "year": 2024,
     "completion": "Story Mode",
     "score": 7,
-    "grid": "assets/img/grids/pc/bl1-grid.webp"
+    "grid": "assets/img/pc/pc/border.webp"
   },
   {
-    "id": "bl2-pirata",
+    "id": "border-2-pirata",
     "name": "Borderlands 2",
     "status": "Finished",
     "platform": "PC",
@@ -129,7 +137,7 @@
     "year": 2024,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/grids/pc/bl2-grid.webp"
+    "grid": "assets/img/pc/pc/border-2.webp"
   },
   {
     "id": "cod-4-pirata",
@@ -140,10 +148,10 @@
     "year": 2025,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/grids/pc/cod-4-grid.webp"
+    "grid": "assets/img/pc/pc/cod-4.webp"
   },
   {
-    "id": "cod-mw2-cr",
+    "id": "cod-mw2-remaster",
     "name": "Call of Duty Modern Warfare 2 Remastered",
     "status": "Finished",
     "platform": "PC",
@@ -151,7 +159,7 @@
     "year": 2025,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/grids/pc/cod-mw2-cr-grid.webp"
+    "grid": "assets/img/pc/pc/cod-mw2-remaster.webp"
   },
   {
     "id": "powerwash",
@@ -162,7 +170,7 @@
     "year": 2025,
     "completion": "Story Mode",
     "score": 8,
-    "grid": "assets/img/grids/pc/powerwash-grid.webp"
+    "grid": "assets/img/pc/pc/powerwash.webp"
   },
   {
     "id": "sr-22",
@@ -173,7 +181,7 @@
     "year": 2025,
     "completion": "Story Mode",
     "score": 7,
-    "grid": "assets/img/grids/pc/sr-22-grid.webp"
+    "grid": "assets/img/pc/epic/sr-22.webp"
   },
   {
     "id": "black-pc",
@@ -184,6 +192,6 @@
     "year": 2026,
     "completion": "Story Mode",
     "score": 10,
-    "grid": "assets/img/grids/pc/black-grid.webp"
+    "grid": "assets/img/pc/pc/black.webp"
   }
 ]
